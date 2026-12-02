@@ -7,9 +7,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           fetch-depth: 0
 
       - name: Lint Terraform
-        uses: actionshub/terraform-lint@main
+        uses: actionshub/terraform-lint@a1375ebf62bdf822f7bddab3d0faba0ae8df4bd4 # 2.0.1
